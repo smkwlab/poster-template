@@ -30,13 +30,14 @@ Docker Desktop・GitHub Desktop・GitHub CLI (gh) が必要です。
 
 ### 準備
 
-GitHub CLI の認証を完了してください：
+GitHub CLI にログインしているか確認してください：
 
 ```bash
-gh auth login
+gh auth status
 ```
 
-**注意:** `gh` コマンドが見つからない場合は [リポジトリ作成の前提条件](https://github.com/smkwlab/student-repo-management/blob/main/docs/PREREQUISITES.md) を参照してください。
+`Logged in to github.com` と表示されれば、そのまま次へ進みます（`gh auth login` をやり直す必要はありません）。
+表示されない場合や `gh` コマンドが見つからない場合は、[リポジトリ作成の前提条件](https://github.com/smkwlab/student-repo-management/blob/main/docs/PREREQUISITES.md) を参照してください。
 
 ### 自動セットアップ（推奨）
 
